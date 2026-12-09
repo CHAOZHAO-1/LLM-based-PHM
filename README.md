@@ -1,4 +1,4 @@
-# ![Awesome](https://img.shields.io/badge/Awesome-Yes-brightgreen)  ![Last update](https://img.shields.io/badge/Last%20update-20260822-blue)  ![Paper number](https://img.shields.io/badge/Paper%20Number-83-orange)
+# ![Awesome](https://img.shields.io/badge/Awesome-Yes-brightgreen)  ![Last update](https://img.shields.io/badge/Last%20update-20261209-blue)  ![Paper number](https://img.shields.io/badge/Paper%20Number-99-orange)
 
 
 ## 目录 (Table of Contents)
@@ -63,7 +63,6 @@
 
 #### 2025 <a name="2025-evaluation"></a>
 
-
 * PHM-Bench: A Domain-Specific Benchmarking Framework for Systematic Evaluation of Large Models in Prognostics and Health Management    \[[Arixv 2025](https://arxiv.org/abs/2508.02490)]
 
 #### 2024 <a name="2024-evaluation"></a>
@@ -84,8 +83,42 @@
 
 #### 2026 <a name="2026-research"></a>
 
-* Digital twin-driven intelligent structural fault diagnosis and decision-making for earth-rock dams using large language models  \[[ES 2026](https://www.sciencedirect.com/science/article/pii/S0141029626012125)]  
 
+# LLM & Agent for Fault Diagnosis / Health Monitoring (2026–2027)
+
+- FaultAgent: A Human-in-the-Loop Intelligent Agent for Explainable and Knowledge-Enhanced Fault Diagnosis \[[IEEE TIM 2026](https://doi.org/10.1109/TIM.2026.3743994)]
+
+- Open-set fault diagnosis using contrastive language-image pretraining with forward-reverse reasoning \[[CI 2027](https://www.sciencedirect.com/science/article/pii/S0166361526001351)]
+
+- Semantic-guided label-free multimodal fault diagnosis bridging time-series and textual data with language models \[[AEI 2027](https://www.sciencedirect.com/science/article/pii/S1474034626008906)]
+
+- FISHER: A Foundation Model for Multimodal Industrial Signal Comprehensive Representation \[[IEEE TII 2026](https://doi.org/10.1109/tii.2026.3698554)]（另附代码库：[GitHub](https://github.com/jianganbai/FISHER)）
+
+- Leveraging large models for domain knowledge-informed architecture search of fault diagnosis \[[EAAI 2026](https://www.sciencedirect.com/science/article/pii/S0952197626025509)]
+
+- Human-Like One-Shot Fault Diagnosis via Large Language Model \[[IEEE TSMC: Systems 2026](https://doi.org/10.1109/TSMC.2025.3635892)]
+
+- Domain-Adapted LLM Knowledge Distillation for Machinery Fault Diagnosis Under Sparse Labeling Condition \[[IEEE IoT-J 2026](https://doi.org/10.1109/JIOT.2026.3736761)]
+
+- DiagAgent: An Autonomous Diagnostic Paradigm With Adaptive Workflow Orchestration and Reflection for Wind Turbine Blade Inspection \[[IEEE TII 2026](https://doi.org/10.1109/tii.2026.3745049)]
+
+- Tool-grounded large language models for decision-level fusion in fault diagnosis \[[MSSP 2026](https://www.sciencedirect.com/science/article/pii/S0888327026011829)]
+
+- An LLM-enabled knowledge graph framework for fault diagnosis in battery manufacturing equipment \[[JIM 2026](https://doi.org/10.1007/s10845-026-02950-z)]
+
+- Graph-Guided Retrieval-Augmented Causal Discovery with LLM reasoning for nonlinear chemical processes \[[PR 2027](https://www.sciencedirect.com/science/article/pii/S003132032602087X)]
+
+- HyperLLM: Hypergraph-Enhanced Large Language Model for Remaining Useful Life Prediction\[[IEEE TII 2026](https://ieeexplore.ieee.org/abstract/document/11755363)]
+
+- Large language model-guided graph semantic attribute propagation for zero-shot industrial fault diagnosis \[[AEI 2027](https://www.sciencedirect.com/science/article/pii/S1474034626011158)]
+
+- Auditable progressive multimodal bearing fault diagnosis with Large language model Screening \[[Measurement 2026](https://www.sciencedirect.com/science/article/pii/S0263224126028939)]
+
+- Hi-LLM: a physics-anchored heterogeneous interaction large language model for robust health monitoring of special equipment \[[JIM 2026](https://link.springer.com/article/10.1007/s10845-026-02990-5)]
+
+- Cognitive emulation for cross-domain anomaly diagnosis: A collaborative multi-LLM framework with few-shot generalization \[[AEI 2027](https://doi.org/10.1016/j.aei.2026.105407)]
+
+* Digital twin-driven intelligent structural fault diagnosis and decision-making for earth-rock dams using large language models  \[[ES 2026](https://www.sciencedirect.com/science/article/pii/S0141029626012125)]  
 
 * GMPF-LLM: gateless multi-physical fusion large language model for fault diagnosis \[[ERE 2026](https://iopscience.iop.org/article/10.1088/2631-8695/ae86b9/meta)]  
 
